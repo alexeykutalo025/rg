@@ -1,0 +1,78 @@
+﻿
+	Особенности репака:
+
+  1. Совмещённые в одном дистрибутиве установка программы или распаковка 
+     портативной версии (установка - согласно разрядности системы, распаковка x86 + x64)
+  2. Выбор редакции программы при установке: 
+     - Free Edition
+     - Business Edition
+     - Technician Edition
+     - Professional Edition /вариант по-умолчанию/
+  3. Платные редакции не требуют регистрации (ключ + блокировка проверки)
+  4. Мультиязычный интерфейс (включая русский)
+  5. Расширенные ярлыки в меню Пуск
+  6. Возможность хранения (выбор при установке) настроек в реестре или в INI-файле
+  7. Возможность блокировки интернет-активности CCleaner (телеметрии):
+     - Без блокировки
+     - Серверы Avast** и проверки лицензии /вариант по-умолчанию/
+     - Полная блокировка*** (программа не видит Интернет)
+     Блокировки исключительно в исполняемых файлах программы (изменения в hosts не вносятся)
+  8. Удалены "мусорные" шпионскией модули программы
+  9. Опционная установка CCEnhancer* (для работы требует .NET Framework 4+),
+     программы для загрузки и обновления расширенных баз CCleaner
+ 10. Подхватывает пользовательские настройки из внешних файлов settings.reg или ccleaner.ini
+
+
+    *ВНИМАНИЕ! При выборе установки CCEnhancer, копируется актуальная на момент обновления перепаковки
+     база дополнительных фильтров и правил очистки. База содержит несколько сотен записей и её подгрузка
+     в программу вызывает задержку работы (кнопка "Анализ" доступна не сразу). Чтобы ускорить CCleaner, 
+     выполните оптимизацию базы под особенности вашей системы. Для этого в CCEnhancer найти пункт 
+     "Дополнительно", а в нём "Облегчить winapp2.ini"
+
+  **Начиная с версии CCleaner 6.18.x без доступа к некоторым серверам Avast, программа стартует с задержкой.
+    Поэтому эти сервера были исключены из патча блокировки, чтобы не было задержки при старте.
+    Вариант с полной блокировкой доступа с сеть, будет запускаться с задержкой 15(или около) сек.
+
+ ***Тест "Скорость" в "Проверка здоровья" не будет работать при полной блокировке доступа с сеть
+   
+
+
+    "Тихая" установка с ключами /SILENT или /VERYSILENT (или файлом "Silent Install.cmd")
+    Для "Тихой" установки портативной версии дополнительный ключ /PORTABLE=1 (или файлом "Unpack Portable.cmd")
+
+
+ ******************************************************************************************************************
+
+	Features repack:
+
+  1. Installation of the program combined with unpacking of the portable version
+  2. Selection the program edition of the installation:
+      - Free Edition
+      - Business Edition
+      - Technician Edition
+      - Professional Edition /default/
+  3. Paid editions does not require registration (key + checking lock)
+  4. Multilingual interface
+  5. Advanced Start menu shortcuts
+  6. Holds program settings (choice at installation) in the registry or in the INI-files
+  7. The ability to block Internet activity CCleaner (telemetry):
+      - No Lock
+      - Avast Servers and license check
+      - Full lock** (the program does not see the Internet) /default/
+     Locking only in executable program files (the changes are not made to the hosts)
+  8. Deleted the "garbage" and spyware modules
+  9. Optional installation CCEnhancer* (requires .NET Framework 4+), program to download and update CCleaner 
+     extended database (mod by wvxwxvw)
+ 10. The ability to import settings from settings.reg or pick up and auto-copy a user customization file ccleaner.ini
+     (if located next to the installer) 
+
+     *Advanced - Trim winapp2.ini to speed up the start of the program if installing CCEnhancer
+
+    **The program (from version 6.18.x) starts with a delay without access to some Avast servers.
+      Therefore these servers were excluded from the blocking patch to avoid a delay at start.
+      The variant with complete blocking of access to the network will start with a delay of 15 (or about) seconds.
+
+   ***Test "Speed" in "Health Check" will not work with a complete access to the network
+
+   "Silent" installation with the /SILENT or /VERYSILENT switches (or the Silent Install.cmd file)
+   For the "silent" unpacking of the portable version, the additional key /PORTABLE=1 (or the file "Unpack Portable.cmd")
